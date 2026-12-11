@@ -1,0 +1,22 @@
+{
+  "name": "educore-microservices",
+  "version": "2.0.0",
+  "private": true,
+  "description": "EduCore tach thanh microservices: auth, account, course, enrollment",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/services/${SERVICE}.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.7",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
